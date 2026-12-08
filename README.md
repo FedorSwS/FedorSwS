@@ -1,4 +1,4 @@
-<img align="right" width="300" src="chess-checkmate-pencil.gif" alt="Chess animation" />
+<img align="right" width="300" src="chess_check.gif" alt="Chess animation" />
 
 # Фёдор Евстигнеев
 
