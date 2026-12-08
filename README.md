@@ -1,4 +1,6 @@
-<img align="right" width="300" src="chess_check.gif" alt="Chess animation" />
+<table>
+  <tr>
+    <td width="60%" valign="top">
 
 # Фёдор Евстигнеев
 
@@ -7,15 +9,25 @@
 - Разрабатываю веб-приложения на Python, работаю с базами данных и мультимедиа
 - Люблю шахматы и чистый код
 
-<br clear="all"/>
+</td>
+    <td width="40%" align="center" valign="middle">
+      <img width="300" src="chess-checkmate-pencil.gif" alt="Chess animation" />
+    </td>
+  </tr>
+</table>
 
----
-
-<img align="left" width="280" src="gif2.gif" alt="Second animation" />
+<table>
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <!-- Вторая гифка на подходе: <img width="280" src="gif2.gif" /> -->
+    </td>
+    <td width="60%" valign="top">
 
 ### Skills
 - **Backend:** Python, Flask / FastAPI, SQL
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Инструменты:** Git, GitHub, Docker, Adobe Photoshop / Illustrator
 
-<br clear="all"/>
+</td>
+  </tr>
+</table>
