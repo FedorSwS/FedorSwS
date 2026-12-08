@@ -1,16 +1,21 @@
-## Hi there 👋
+<img align="right" width="300" src="chess-checkmate-pencil.gif" alt="Chess animation" />
 
-<!--
-**FedorSwS/FedorSwS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Фёдор Евстигнеев
 
-Here are some ideas to get you started:
+### About me
+- Студент ИПМКН (Тульский государственный университет)
+- Разрабатываю веб-приложения на Python, работаю с базами данных и мультимедиа
+- Люблю шахматы и чистый код
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br clear="all"/>
+
+---
+
+<img align="left" width="280" src="gif2.gif" alt="Second animation" />
+
+### Skills
+- **Backend:** Python, Flask / FastAPI, SQL
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Инструменты:** Git, GitHub, Docker, Adobe Photoshop / Illustrator
+
+<br clear="all"/>
