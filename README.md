@@ -11,7 +11,7 @@
 
 </td>
     <td width="40%" align="center" valign="middle">
-      <img width="300" src="chess-checkmate-pencil.gif" alt="Chess animation" />
+      <img width="300" src="chess_check.gif" alt="Chess animation" />
     </td>
   </tr>
 </table>
