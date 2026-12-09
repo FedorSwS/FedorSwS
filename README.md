@@ -1,4 +1,4 @@
-<img align="center" width="700" src="logo.jpg" alt="Github Profile" />
+<img align="center" width="100%" src="logo.jpg" alt="Github Profile" />
 
 <img align="right" width="300" src="chess_check.gif" alt="Chess animation" />
 
