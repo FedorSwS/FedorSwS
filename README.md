@@ -3,8 +3,8 @@
 ### Фёдор Евстигнеев
 
 #### About me
-- Студент ИПМКН (Тульский государственный университет)
-- Разрабатываю веб-приложения на Python, работаю с базами данных и мультимедиа
+- Разрабатываю масштабируемые веб-приложения и API
+- В настоящее время занимаюсь мобильной разработкой и углублённо изучаю архитектуру ПО (архитектурные стили и паттерны)
 - Люблю шахматы и чистый код
 
 <br clear="all"/>
@@ -14,7 +14,7 @@
 <!-- <img align="left" width="280" src="gif2.gif" alt="Second animation" /> -->
 
 ### Skills
-- **Backend:** Python, Flask / FastAPI, SQL
+- **Backend:** Python (Flask, FastAPI, SQLAlchemy, Pydantic, asyncio), PostgreSQL, SQL, REST API
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Инструменты:** Git, GitHub, Docker, Adobe Photoshop / Illustrator
 
