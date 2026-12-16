@@ -16,6 +16,6 @@
 ### Skills
 - **Backend:** Python (Flask, FastAPI, SQLAlchemy, Pydantic, asyncio), PostgreSQL, SQL, REST API
 - **Frontend:** HTML5, CSS3, JavaScript
-- **Инструменты:** Git, GitHub, Docker, Adobe Photoshop / Illustrator
+- **Инструменты:** Git, GitHub, Docker
 
 <br clear="all"/>
